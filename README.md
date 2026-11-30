@@ -23,6 +23,7 @@ My leetcode problem solutions
 | [0345-reverse-vowels-of-a-string](https://github.com/swetakardam/Leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/swetakardam/Leetcode-solutions/tree/master/0383-ransom-note) |
 | [0443-string-compression](https://github.com/swetakardam/Leetcode-solutions/tree/master/0443-string-compression) |
+| [0459-repeated-substring-pattern](https://github.com/swetakardam/Leetcode-solutions/tree/master/0459-repeated-substring-pattern) |
 | [0500-keyboard-row](https://github.com/swetakardam/Leetcode-solutions/tree/master/0500-keyboard-row) |
 | [1108-defanging-an-ip-address](https://github.com/swetakardam/Leetcode-solutions/tree/master/1108-defanging-an-ip-address) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/swetakardam/Leetcode-solutions/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -207,6 +208,7 @@ My leetcode problem solutions
 ## String Matching
 |  |
 | ------- |
+| [0459-repeated-substring-pattern](https://github.com/swetakardam/Leetcode-solutions/tree/master/0459-repeated-substring-pattern) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/swetakardam/Leetcode-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Dynamic Programming
 |  |
@@ -245,4 +247,12 @@ My leetcode problem solutions
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/swetakardam/Leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
+## Z Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/swetakardam/Leetcode-solutions/tree/master/0459-repeated-substring-pattern) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/swetakardam/Leetcode-solutions/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->
