@@ -13,6 +13,7 @@ My leetcode problem solutions
 | [0231-power-of-two](https://github.com/swetakardam/Leetcode-solutions/tree/master/0231-power-of-two) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/swetakardam/Leetcode-solutions/tree/master/3232-find-if-digit-game-can-be-won) |
+| [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
 ## String
 |  |
 | ------- |
@@ -99,6 +100,7 @@ My leetcode problem solutions
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -231,6 +233,7 @@ My leetcode problem solutions
 | ------- |
 | [0455-assign-cookies](https://github.com/swetakardam/Leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/swetakardam/Leetcode-solutions/tree/master/0881-boats-to-save-people) |
+| [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
 ## Timsort
 |  |
 | ------- |
