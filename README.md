@@ -9,6 +9,7 @@ My leetcode problem solutions
 | [0007-reverse-integer](https://github.com/swetakardam/Leetcode-solutions/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/swetakardam/Leetcode-solutions/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/swetakardam/Leetcode-solutions/tree/master/0050-powx-n) |
+| [0067-add-binary](https://github.com/swetakardam/Leetcode-solutions/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/swetakardam/Leetcode-solutions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/swetakardam/Leetcode-solutions/tree/master/0342-power-of-four) |
@@ -21,6 +22,7 @@ My leetcode problem solutions
 | ------- |
 | [0014-longest-common-prefix](https://github.com/swetakardam/Leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/swetakardam/Leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0067-add-binary](https://github.com/swetakardam/Leetcode-solutions/tree/master/0067-add-binary) |
 | [0205-isomorphic-strings](https://github.com/swetakardam/Leetcode-solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/swetakardam/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/swetakardam/Leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
@@ -134,6 +136,7 @@ My leetcode problem solutions
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/swetakardam/Leetcode-solutions/tree/master/0054-spiral-matrix) |
+| [0067-add-binary](https://github.com/swetakardam/Leetcode-solutions/tree/master/0067-add-binary) |
 | [0832-flipping-an-image](https://github.com/swetakardam/Leetcode-solutions/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/swetakardam/Leetcode-solutions/tree/master/0867-transpose-matrix) |
 | [1389-create-target-array-in-the-given-order](https://github.com/swetakardam/Leetcode-solutions/tree/master/1389-create-target-array-in-the-given-order) |
@@ -143,6 +146,7 @@ My leetcode problem solutions
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/swetakardam/Leetcode-solutions/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/swetakardam/Leetcode-solutions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/swetakardam/Leetcode-solutions/tree/master/0342-power-of-four) |
 | [0832-flipping-an-image](https://github.com/swetakardam/Leetcode-solutions/tree/master/0832-flipping-an-image) |
