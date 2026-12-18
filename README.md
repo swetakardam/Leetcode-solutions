@@ -14,6 +14,7 @@ My leetcode problem solutions
 | [0231-power-of-two](https://github.com/swetakardam/Leetcode-solutions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/swetakardam/Leetcode-solutions/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/swetakardam/Leetcode-solutions/tree/master/0509-fibonacci-number) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/swetakardam/Leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/swetakardam/Leetcode-solutions/tree/master/3232-find-if-digit-game-can-be-won) |
 | [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
