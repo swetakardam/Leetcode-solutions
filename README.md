@@ -21,6 +21,7 @@ My leetcode problem solutions
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/swetakardam/Leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/swetakardam/Leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/swetakardam/Leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0067-add-binary](https://github.com/swetakardam/Leetcode-solutions/tree/master/0067-add-binary) |
@@ -195,6 +196,7 @@ My leetcode problem solutions
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/swetakardam/Leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0027-remove-element](https://github.com/swetakardam/Leetcode-solutions/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/swetakardam/Leetcode-solutions/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/swetakardam/Leetcode-solutions/tree/master/0075-sort-colors) |
@@ -241,6 +243,7 @@ My leetcode problem solutions
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/swetakardam/Leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/swetakardam/Leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/swetakardam/Leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/swetakardam/Leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
@@ -294,4 +297,8 @@ My leetcode problem solutions
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/swetakardam/Leetcode-solutions/tree/master/0509-fibonacci-number) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/swetakardam/Leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
