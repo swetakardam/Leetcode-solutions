@@ -154,6 +154,7 @@ My leetcode problem solutions
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/swetakardam/Leetcode-solutions/tree/master/0067-add-binary) |
+| [0190-reverse-bits](https://github.com/swetakardam/Leetcode-solutions/tree/master/0190-reverse-bits) |
 | [0231-power-of-two](https://github.com/swetakardam/Leetcode-solutions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/swetakardam/Leetcode-solutions/tree/master/0342-power-of-four) |
 | [0832-flipping-an-image](https://github.com/swetakardam/Leetcode-solutions/tree/master/0832-flipping-an-image) |
@@ -258,6 +259,7 @@ My leetcode problem solutions
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/swetakardam/Leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/swetakardam/Leetcode-solutions/tree/master/0053-maximum-subarray) |
+| [0190-reverse-bits](https://github.com/swetakardam/Leetcode-solutions/tree/master/0190-reverse-bits) |
 ## Greedy
 |  |
 | ------- |
