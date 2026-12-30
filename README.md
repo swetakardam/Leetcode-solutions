@@ -43,6 +43,7 @@ My leetcode problem solutions
 | [1844-replace-all-digits-with-characters](https://github.com/swetakardam/Leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/swetakardam/Leetcode-solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/swetakardam/Leetcode-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Stack
 |  |
@@ -108,6 +109,7 @@ My leetcode problem solutions
 | [1929-concatenation-of-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/swetakardam/Leetcode-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2295-replace-elements-in-an-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -190,6 +192,7 @@ My leetcode problem solutions
 | [0500-keyboard-row](https://github.com/swetakardam/Leetcode-solutions/tree/master/0500-keyboard-row) |
 | [1748-sum-of-unique-elements](https://github.com/swetakardam/Leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/swetakardam/Leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/swetakardam/Leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
@@ -232,6 +235,7 @@ My leetcode problem solutions
 | [1051-height-checker](https://github.com/swetakardam/Leetcode-solutions/tree/master/1051-height-checker) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/swetakardam/Leetcode-solutions/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1748-sum-of-unique-elements](https://github.com/swetakardam/Leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/swetakardam/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Bubble Sort
 |  |
 | ------- |
