@@ -323,4 +323,8 @@ My leetcode problem solutions
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/swetakardam/Leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/swetakardam/Leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
